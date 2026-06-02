@@ -1,0 +1,18 @@
+# Fichiers système
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Éditeurs / IDE
+.vscode/
+.idea/
+*.swp
+*~
+
+# Archives & temporaires
+*.zip
+*.rar
+*.7z
+*.tmp
+*.bak
+*.log

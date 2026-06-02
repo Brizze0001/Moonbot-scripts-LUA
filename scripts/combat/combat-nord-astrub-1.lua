@@ -1,0 +1,65 @@
+function move()
+    return {
+        { map = "-1,-15", path = "top", gather = false, fight = true },
+        { map = "-1,-16", path = "top", gather = false, fight = true },
+        { map = "-1,-17", path = "top", gather = false, fight = true },
+        { map = "-1,-18", path = "top", gather = false, fight = true },
+        { map = "-1,-19", path = "top", gather = false, fight = true },
+        { map = "-1,-20", path = "top", gather = false, fight = true },
+        { map = "-1,-21", path = "right", gather = false, fight = true },
+        { map = "0,-21", path = "right", gather = false, fight = true },
+        { map = "1,-21", path = "right", gather = false, fight = true },
+        { map = "2,-21", path = "right", gather = false, fight = true },
+        { map = "3,-21", path = "right", gather = false, fight = true },
+        { map = "4,-21", path = "right", gather = false, fight = true },
+        { map = "5,-20", path = "left", gather = false, fight = true },
+        { map = "5,-21", path = "bottom", gather = false, fight = true },
+        { map = "4,-20", path = "left", gather = false, fight = true },
+        { map = "3,-20", path = "left", gather = false, fight = true },
+        { map = "2,-20", path = "left", gather = false, fight = true },
+        { map = "1,-20", path = "left", gather = false, fight = true },
+        { map = "0,-20", path = "bottom", gather = false, fight = true },
+        { map = "0,-19", path = "right", gather = false, fight = true },
+        { map = "1,-19", path = "right", gather = false, fight = true },
+        { map = "2,-19", path = "right", gather = false, fight = true },
+        { map = "3,-19", path = "right", gather = false, fight = true },
+        { map = "4,-19", path = "right", gather = false, fight = true },
+        { map = "5,-19", path = "right", gather = false, fight = true },
+        { map = "6,-19", path = "right", gather = false, fight = true },
+        { map = "6,-20", path = "left", gather = false, fight = true },
+        { map = "6,-21", path = "bottom", gather = false, fight = true },
+        { map = "7,-20", path = "bottom", gather = false, fight = true },
+        { map = "7,-21", path = "bottom", gather = false, fight = true },
+        { map = "7,-19", path = "bottom", gather = false, fight = true },
+        { map = "7,-18", path = "left", gather = false, fight = true },
+        { map = "6,-18", path = "left", gather = false, fight = true },
+        { map = "5,-18", path = "left", gather = false, fight = true },
+        { map = "4,-18", path = "left", gather = false, fight = true },
+        { map = "3,-18", path = "bottom", gather = false, fight = true },
+        { map = "3,-17", path = "right", gather = false, fight = true },
+        { map = "4,-17", path = "right", gather = false, fight = true },
+        { map = "6,-17", path = "right", gather = false, fight = true },
+        { map = "5,-17", path = "right", gather = false, fight = true },
+        { map = "7,-17", path = "bottom", gather = false, fight = true },
+        { map = "7,-16", path = "left", gather = false, fight = true },
+        { map = "6,-16", path = "left", gather = false, fight = true },
+        { map = "5,-16", path = "left", gather = false, fight = true },
+        { map = "3,-16", path = "bottom", gather = false, fight = true },
+        { map = "2,-16", path = "left", gather = false, fight = true },
+        { map = "1,-16", path = "bottom", gather = false, fight = true },
+        { map = "3,-15", path = "left", gather = false, fight = true },
+        { map = "2,-15", path = "top", gather = false, fight = true },
+        { map = "1,-15", path = "left", gather = false, fight = true },
+        { map = "0,-15", path = "left", gather = false, fight = true },
+                { map = "7549", path = 381 },
+                { map = "7414", path = "left" , fight = true}
+    }
+end
+
+function bank()
+    map.moveTowardMap(7549)
+return 
+{
+         { map = "7549", npcBank = true},   
+}
+end
