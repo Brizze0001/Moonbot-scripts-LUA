@@ -1,5 +1,7 @@
 # Moonbot Rétro — Scripts LUA pour Dofus Rétro 🌙🤖
 
+**🌐 Langues / Languages / Idiomas : [🇫🇷 Français](README.md) · [🇬🇧 English](README.en.md) · [🇪🇸 Español](README.es.md)**
+
 > **Bibliothèque officielle de scripts LUA pour [Moonbot Rétro](https://moon-bot.io/), le bot Dofus Rétro nouvelle génération.**
 > Combat, farm, récolte, déplacement et IA de combat — des scripts `.lua` prêts à l'emploi pour automatiser votre personnage sur Dofus Rétro.
 
